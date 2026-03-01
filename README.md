@@ -1,10 +1,8 @@
-# LaTeX Resume Template
+## LaTeX Resume Template
 
 This is a clean and minimal LaTeX resume template designed for Computer Science and Engineering students or professionals. It is simple, structured, and easy to customize.
 
----
-
-## Features
+### Features
 
 - Clean academic/technical resume layout
 - Sectioned format (Summary, Skills, Projects, Experience, Education, etc.)
@@ -12,9 +10,7 @@ This is a clean and minimal LaTeX resume template designed for Computer Science 
 - Easy to edit and customize
 - A4 paper format with compact margins
 
----
-
-## Requirements
+### Requirements
 
 To use this template, you need:
 
@@ -25,11 +21,11 @@ To use this template, you need:
 
 ---
 
-## How to Use
+### How to Use
 
-### 1. Clone or Download
+#### 1. Clone or Download
 
 Download the `.tex` file or clone this repository:
 
 ```bash
-git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/Shaliinii28/Resume-latex-template.git)
+git clone https://github.com/Shaliinii28/Resume-latex-template.git
