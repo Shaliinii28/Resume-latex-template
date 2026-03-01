@@ -19,8 +19,6 @@ To use this template, you need:
   - MacTeX (Mac)
 - Or an online LaTeX editor such as Overleaf
 
----
-
 ### How to Use
 
 #### 1. Clone or Download
